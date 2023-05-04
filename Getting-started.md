@@ -8,6 +8,6 @@ It uses nightly features but the [rust-toolchain.toml](https://github.com/RoxDev
 # File structure
 * Cargo.toml : Standard
 * src/
- - ast.rs : AST structs and enums
- - parser.rs : Actual parsers 
- - lib.rs : Standard gateway file, also enables nightly features
+ 1. ast.rs : AST structs and enums
+ 2. parser.rs : Actual parsers 
+ 3. lib.rs : Standard gateway file, also enables nightly features
